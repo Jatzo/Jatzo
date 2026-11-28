@@ -1,58 +1,47 @@
-<div align="center">
+<img src="header.svg" alt="Jatzo. AI cybersecurity tools, built by Joe. Open to roles in AI security and software development. North East England." width="100%">
 
-<img src="header_1.svg" alt="Jatzo: cybersecurity for the threats that reach your people. Check. Understand. Act." width="100%" />
+I am Joe, and Jatzo is the name I build under. I build AI cybersecurity tools and want to do it for a living. Otis and Prompt Gauntlet, the first two projects below, are the best examples. I am in the North East of England, and I build in public, so you can read the work before we talk. Say hello: [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
 
-<br />
+## Selected work
 
-[**Website**](https://jatzo.co.uk) &nbsp;·&nbsp; [**Try it free**](https://jatzo.co.uk/free-check) &nbsp;·&nbsp; [**Email me**](mailto:joe@jatzo.co.uk)
+**[Otis](https://github.com/Jatzo/Otis-AI-Security-Advisor)**: can a bot answer questions about real vulnerabilities without making things up? It reads NVD, GitHub advisories and CISA KEV, cites its sources, checks every claim against them, and says when it does not know. `Python`
 
-<br />
+**[Prompt Gauntlet](https://github.com/Jatzo/Prompt-Gauntlet)**: what if a prompt-injection defence attacked itself? An attacker, a defender and a judge race each other on a live dashboard, and every weakness found is written up with its fix. `Python`
 
-**172** detection rules &nbsp;·&nbsp; **192** businesses in our spoofing study &nbsp;·&nbsp; **5** free checks a month
+**[3D ThreatMap](https://github.com/Jatzo/3D-ThreatMap)**: what does an attack look like on a globe? Arcs, a live feed and stats over WebSockets. Events are synthetic by default, or a replay of public honeypot data with an ATT&CK-mapped classifier. 108 tests. `Python` `FastAPI`
 
-</div>
+**[Pitwall](https://github.com/Jatzo/Pitwall)**: can a race be simulated the same way every time? A team manager in the browser with a deterministic, calibrated simulation. 352 tests, deployed from CI. `TypeScript` `React`
 
----
+**[football-value-model](https://github.com/Jatzo/football-value-model)**: does it beat the bookmakers? No. Mean closing line value was -6.8% over 1,407 paper bets. I kept the result. `Python` `Flask`
 
-## Hello! 👋
+## Skills and tools
 
-I'm Joe, and I am the founder of **[Jatzo](https://jatzo.co.uk)**, a cybersecurity company based in the United Kingdom.
-
-I build tools that catch phishing and invoice fraud, then explain what they found in plain English. No jargon, just what's wrong and what to do about it.
-
-My main stack is Python, Flask, SQLite, JavaScript, HTML/CSS, Docker, Linux, Git and GitHub Actions, with REST APIs, Stripe and Microsoft 365 / Graph for integrations.
-
-I like detection & automation work but always looking for something new to try!
-
-## Why now?
-
-I've loved computers since I got my first laptop at the age of 9, development and cybersecurity have interested me for well over ten years. For a long time it stayed a hobby while I settled into a comfortable everyday routine.
-
-At the end of 2025 I was offered voluntary redundancy and saw it as the chance for a fresh start. Over the past year I've put my focus into development and security, studying and building towards a career I genuinely care about.
-
-That's why this GitHub account is fairly new. The interest isn't! I have more passion now than for anything I've done before. For a long time I let nerves hold me back from putting myself and my work out there. Getting past that has been just as big part of this journey.
-
+| Area | What I work with |
+| --- | --- |
+| AI security | Prompt-injection defence, answers grounded in cited sources, attacker and defender agents tested against a judge, checking model output against evidence |
+| Detection | Phishing analysis, detection rules, MITRE ATT&CK mapping, email authentication (SPF, DKIM, DMARC), honeypot data |
+| Languages | Python, TypeScript, JavaScript, Go, SQL (SQLite), HTML and CSS |
+| Frameworks | Flask, FastAPI, React, Vite |
+| Platform | Docker, Linux, Git, GitHub Actions, REST APIs, WebSockets, Stripe, Microsoft 365 and Graph |
+| Practice | Tests first, CI on every change, evidence with every claim, plain-English reports |
 
 ## Research
 
-I publish [research](https://jatzo.co.uk/research) on the threats that reach people by email, written in plain English.
+I write about the threats that reach people by email, in plain English. The dangerous emails do not look dangerous.
 
-- [**Email spoofing protection across North East businesses**](https://jatzo.co.uk/research/north-east-email-spoofing-2026): a check of the public DNS records of 192 businesses on one day
-- [**ClickFix: getting the victim to run the command**](https://jatzo.co.uk/research/clickfix): the technique that has the reader paste the command themselves
-- [**Device code phishing: the sign-in page is real**](https://jatzo.co.uk/research/device-code-phishing): an account takeover where nothing is spoofed
-- [**Detection rules mapped to MITRE ATT&CK**](https://jatzo.co.uk/research/mitre-attack-mapping): how each Jatzo rule maps to the framework, and why some map to nothing
+- [Email spoofing protection across North East businesses](https://jatzo.co.uk/research/north-east-email-spoofing-2026): the public DNS records of 192 businesses, checked on one day
+- [ClickFix: getting the victim to run the command](https://jatzo.co.uk/research/clickfix)
+- [Device code phishing: the sign-in page is real](https://jatzo.co.uk/research/device-code-phishing)
+- [Detection rules mapped to MITRE ATT&CK](https://jatzo.co.uk/research/mitre-attack-mapping): how each rule maps, and why some map to nothing
 
-<br />
+## Jatzo
 
-## Need something built?
+[Jatzo](https://jatzo.co.uk) catches phishing and invoice fraud, then explains what it found in plain English. It has 172 detection rules and 5 free checks a month: [try one](https://jatzo.co.uk/free-check). Agencies can also hire me for [white-label development](https://jatzo.co.uk/white-label-developer).
 
-I also take on **[white-label development](https://jatzo.co.uk/white-label-developer)** for agencies: integrations, automation, web apps and security work, delivered in your name.
+## Outside work
 
----
+OSRS, mostly. I built [Maxed-Out](https://github.com/Jatzo/Maxed-Out), a tower defence in the browser where a genetic algorithm learns where to build, and you can watch it. It is an unofficial fan project and is not affiliated with Jagex.
 
-<div align="center">
+## Background
 
-**Get in touch:** [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
-
-<sub>You'll likely find me playing OSRS while developing.</sub>
-</div>
+I got my first laptop at 9. Security and development stayed a hobby for years, until voluntary redundancy at the end of 2025 let me do it properly. This account is new. The interest is not.
