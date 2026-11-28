@@ -1,6 +1,6 @@
 <img src="header.svg" alt="Jatzo. AI cybersecurity tools, built by Joe. Open to roles in AI security and software development. North East England." width="100%">
 
-I am Joe, and Jatzo is the name I build under. I build AI cybersecurity tools and want to do it for a living. Otis and Prompt Gauntlet, the first two projects below, are the best examples. 
+I am Joe and Jatzo is the name I build under. I build AI cybersecurity tools and want to do it for a living. Otis and Prompt Gauntlet, the first two projects below, are the best examples. 
 Contact me: [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
 
 ## Selected work
