@@ -5,9 +5,9 @@ Contact me: [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
 
 ## Selected work
 
-**[Otis](https://github.com/Jatzo/Otis-AI-Security-Advisor)**: can a bot answer questions about real vulnerabilities without making things up? It reads NVD, GitHub advisories and CISA KEV, cites its sources, checks every claim against them, and says when it does not know. `Python`
+**[Otis](https://github.com/Jatzo/Otis-AI-Security-Advisor)**: can a bot answer questions about real vulnerabilities without making things up? It reads NVD, GitHub advisories and CISA KEV, cites its sources, checks every claim against them, and says when it does not know. `Python` `RAG`
 
-**[Prompt Gauntlet](https://github.com/Jatzo/Prompt-Gauntlet)**: what if a prompt-injection defence attacked itself? An attacker, a defender and a judge race each other on a live dashboard, and every weakness found is written up with its fix. `Python`
+**[Prompt Gauntlet](https://github.com/Jatzo/Prompt-Gauntlet)**: what if a prompt-injection defence attacked itself? An attacker, a defender and a judge race each other on a live dashboard, and every weakness found is written up with its fix. `Python` `Prompt Injection`
 
 **[3D ThreatMap](https://github.com/Jatzo/3D-ThreatMap)**: what does an attack look like on a globe? Arcs, a live feed and stats over WebSockets. Events are synthetic by default, or a replay of public honeypot data with an ATT&CK-mapped classifier. 108 tests. `Python` `FastAPI`
 
