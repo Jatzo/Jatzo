@@ -17,8 +17,6 @@ Contact me: [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
 
 **[Pitwall](https://github.com/Jatzo/Pitwall)**: can a race be simulated the same way every time? A team manager in the browser with a deterministic, calibrated simulation. 352 tests, deployed from CI. `TypeScript` `React` `Simulation` `CI/CD`
 
-**Also:** [football-value-model](https://github.com/Jatzo/football-value-model), which asks whether a model beats the bookmakers. It does not: mean closing line value was -6.8% over 1,407 paper bets, and I kept the result. [Opal](https://github.com/Jatzo/Opal) designs a website in words from a description, then builds it once you agree.
-
 ## Skills and tools
 
 | Area | What I work with |
