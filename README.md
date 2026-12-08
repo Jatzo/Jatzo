@@ -1,6 +1,7 @@
 <img src="header.svg" alt="Jatzo. AI cybersecurity tools, built by Joe. Open to roles in AI security and software development. North East England." width="100%">
 
 I am Joe and Jatzo is the name I build under. I build AI cybersecurity tools and want to do it for a living. Otis and Prompt Gauntlet, the first two projects below, are the best examples. 
+Looking for: roles in AI engineering, AI security, AI automation, cybersecurity, LLM evaluation, quality assurance and test automation, or software development, in North East England or remote.  
 Contact me: [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
 
 ## Selected work
@@ -22,11 +23,15 @@ Contact me: [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
 | Area | What I work with |
 | --- | --- |
 | AI security | Prompt-injection defence, answers grounded in cited sources, attacker and defender agents tested against a judge, checking model output against evidence |
+| LLM engineering | Structured output checked against a schema, the model as a judge of one narrow question, every quote it gives confirmed by code, prompt caching, the batch API, a cost estimate before every call |
+| Evaluation | Test sets with hand-checked answer keys, a hold-out set kept apart from tuning, regression and guard sets, a replay harness for prompt changes, an evidence log of every measured change |
+| Retrieval | SQLite full-text search ranked by BM25, citations checked against the source. I measured embedding search, found it ranked the right passages worse, and removed it |
+| Quality assurance | Tests first, pytest and Hypothesis (property-based tests), Playwright tests in the browser, regression suites, every feature used the way a user would before I call it done. LawTriage has 2,014 tests |
 | Detection | Phishing analysis, detection rules, MITRE ATT&CK mapping, email authentication (SPF, DKIM, DMARC), honeypot data |
 | Languages | Python, TypeScript, JavaScript, Go, SQL (SQLite), HTML and CSS |
 | Frameworks | Flask, FastAPI, React, Vite |
-| Platform | Docker, Linux, Git, GitHub Actions, REST APIs, WebSockets, Stripe, Microsoft 365 and Graph |
-| Practice | Tests first, CI on every change, evidence with every claim, plain-English reports |
+| Platform | Docker, Linux, Git, GitHub Actions, GitHub Pages, REST APIs, WebSockets, OCR (Tesseract), PDF and Word processing, Stripe, Microsoft 365 and Graph |
+| Practice | CI on every change, seeded runs that replay exactly, hash-chained audit logs, evidence with every claim, plain-English reports |
 
 ## Research
 
