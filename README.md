@@ -5,15 +5,19 @@ Contact me: [joe@jatzo.co.uk](mailto:joe@jatzo.co.uk)
 
 ## Selected work
 
-**[Otis](https://github.com/Jatzo/Otis-AI-Security-Advisor)**: can a bot answer questions about real vulnerabilities without making things up? It reads NVD, GitHub advisories and CISA KEV, cites its sources, checks every claim against them, and says when it does not know. `Python` `RAG`
+**[Otis](https://github.com/Jatzo/Otis-AI-Security-Advisor)**: can a bot answer questions about real vulnerabilities without making things up? It reads NVD, GitHub advisories and CISA KEV, cites its sources, checks every claim against them, and says when it does not know. `Python` `RAG` `AI Security` `LLM Evaluation` `Hallucination Detection`
 
-**[Prompt Gauntlet](https://github.com/Jatzo/Prompt-Gauntlet)**: what if a prompt-injection defence attacked itself? An attacker, a defender and a judge race each other on a live dashboard, and every weakness found is written up with its fix. `Python` `Prompt Injection`
+**[Prompt Gauntlet](https://github.com/Jatzo/Prompt-Gauntlet)**: what if a prompt-injection defence attacked itself? An attacker, a defender and a judge race each other on a live dashboard, and every weakness found is written up with its fix. `Python` `Prompt Injection` `LLM Security` `Red Teaming` `Multi-Agent`
 
-**[3D ThreatMap](https://github.com/Jatzo/3D-ThreatMap)**: what does an attack look like on a globe? Arcs, a live feed and stats over WebSockets. Events are synthetic by default, or a replay of public honeypot data with an ATT&CK-mapped classifier. 108 tests. `Python` `FastAPI`
+**[Fogline](https://github.com/Jatzo/Fogline)**: what do LLM agents do when they can only act through code that checks them? Five civilisations share one map, each run by an LLM ruler that sees only what its own civ has seen. Rulers propose actions as JSON, the engine checks and resolves every one, and every reply is stored, so any run replays exactly. The first full run made 1,404 model calls over 400 ticks. `Python` `LLM Agents` `Agent Guardrails` `Multi-Agent` `Reproducibility`
 
-**[Pitwall](https://github.com/Jatzo/Pitwall)**: can a race be simulated the same way every time? A team manager in the browser with a deterministic, calibrated simulation. 352 tests, deployed from CI. `TypeScript` `React`
+**[LawTriage](https://github.com/Jatzo/LawTriage-Showcase)**: can a solicitor trust a letter someone wrote with an AI chatbot? LawTriage checks AI-written letters, witness statements and skeleton arguments against the matter file, Find Case Law and legislation.gov.uk, and puts every error beside its source for a solicitor to decide. On 23 test documents it flagged 391 of 403 errors, and gave the exact verdict on 86%, short of my 95% bar. It is still in progress and not yet accurate enough for me to stand behind, so the code stays private until it is. The link is a showcase: what it does, screenshots and results. `Python` `FastAPI` `LLM Evaluation` `AI Assurance` `Document AI` `Legal Tech`
 
-**[football-value-model](https://github.com/Jatzo/football-value-model)**: does it beat the bookmakers? No. Mean closing line value was -6.8% over 1,407 paper bets. I kept the result. `Python` `Flask`
+**[3D ThreatMap](https://github.com/Jatzo/3D-ThreatMap)**: what does an attack look like on a globe? Arcs, a live feed and stats over WebSockets. Events are synthetic by default, or a replay of public honeypot data with an ATT&CK-mapped classifier. 108 tests. `Python` `FastAPI` `WebSockets` `MITRE ATT&CK` `Threat Intelligence`
+
+**[Pitwall](https://github.com/Jatzo/Pitwall)**: can a race be simulated the same way every time? A team manager in the browser with a deterministic, calibrated simulation. 352 tests, deployed from CI. `TypeScript` `React` `Simulation` `CI/CD`
+
+**Also:** [football-value-model](https://github.com/Jatzo/football-value-model), which asks whether a model beats the bookmakers. It does not: mean closing line value was -6.8% over 1,407 paper bets, and I kept the result. [Opal](https://github.com/Jatzo/Opal) designs a website in words from a description, then builds it once you agree.
 
 ## Skills and tools
 
