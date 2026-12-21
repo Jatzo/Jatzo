@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="t d">
+<title id="t">Jatzo</title>
+<desc id="d">Jatzo. Jatzo catches phishing and invoice fraud, then explains what it found in plain English. It has 172 detection rules and 5 free checks a month.</desc>
+<style>svg{--paper:#04090c;--paper2:#091015;--ink:#ebeff2;--ink2:#bdc6ca;--muted:#89949a;--rule:#20282c;--rule2:#30393f;--accent:#bcf053;}.f-paper{fill:var(--paper);}.f-paper2{fill:var(--paper2);}.f-ink{fill:var(--ink);}.f-ink2{fill:var(--ink2);}.f-muted{fill:var(--muted);}.f-rule{fill:var(--rule);}.f-rule2{fill:var(--rule2);}.f-accent{fill:var(--accent);}.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;}.light{font-family:'Segoe UI Light', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;}.tech{font-family:Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;}.display{font-family:'Segoe UI Variable Display', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;}.mono{font-family:ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, Menlo, monospace;font-variant-numeric:tabular-nums;}.caps{text-transform:uppercase;letter-spacing:0.02em;}@media (prefers-reduced-motion: reduce){*{animation:none !important;}}</style>
+<rect x="0" y="0" width="1200" height="280" rx="8" fill="var(--paper)" stroke="none" stroke-width="1"/>
+<line x1="10" y1="10" x2="28" y2="10" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="10" x2="10" y2="28" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="270" x2="28" y2="270" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="270" x2="10" y2="252" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="1190" y1="10" x2="1172" y2="10" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="1190" y1="10" x2="1190" y2="28" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="1190" y1="270" x2="1172" y2="270" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="1190" y1="270" x2="1190" y2="252" stroke="var(--rule2)" stroke-width="1"/>
+<text x="48" y="72" font-size="34" font-weight="400" text-anchor="start" class="light f-ink">Jatzo</text>
+<text x="48" y="120" font-size="22" font-weight="300" class="light f-ink2">Jatzo catches phishing and invoice fraud, then explains what it</text>
+<text x="48" y="154" font-size="22" font-weight="300" class="light f-ink2">found in plain English. It has 172 detection rules and 5 free</text>
+<text x="48" y="188" font-size="22" font-weight="300" class="light f-ink2">checks a month.</text>
+<text x="48" y="244" font-size="18" font-weight="400" text-anchor="start" class="sans f-accent">jatzo.co.uk</text>
+<text x="830" y="150" font-size="72" font-weight="200" text-anchor="start" class="light f-accent">172</text>
+<text x="830" y="182" font-size="17" font-weight="400" text-anchor="start" class="sans f-ink2">detection rules</text>
+<text x="1000" y="150" font-size="72" font-weight="200" text-anchor="start" class="light f-accent">5</text>
+<text x="1000" y="182" font-size="17" font-weight="400" text-anchor="start" class="sans f-ink2">free checks a month</text>
+</svg>

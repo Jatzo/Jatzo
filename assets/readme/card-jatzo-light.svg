@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-labelledby="t d">
+<title id="t">Jatzo</title>
+<desc id="d">Jatzo: Is this email phishing or invoice fraud? 172 detection rules for phishing and fraud. 5 free checks a month, results in plain English.</desc>
+<style>svg{--paper:#04090c;--paper2:#091015;--ink:#ebeff2;--ink2:#bdc6ca;--muted:#89949a;--rule:#20282c;--rule2:#30393f;--accent:#bcf053;}.f-paper{fill:var(--paper);}.f-paper2{fill:var(--paper2);}.f-ink{fill:var(--ink);}.f-ink2{fill:var(--ink2);}.f-muted{fill:var(--muted);}.f-rule{fill:var(--rule);}.f-rule2{fill:var(--rule2);}.f-accent{fill:var(--accent);}.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;}.light{font-family:'Segoe UI Light', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;}.tech{font-family:Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;}.display{font-family:'Segoe UI Variable Display', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;}.mono{font-family:ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, Menlo, monospace;font-variant-numeric:tabular-nums;}.caps{text-transform:uppercase;letter-spacing:0.02em;}@media (prefers-reduced-motion: reduce){*{animation:none !important;}}</style>
+<rect x="0" y="0" width="600" height="340" rx="8" fill="var(--paper)" stroke="none" stroke-width="1"/>
+<line x1="10" y1="10" x2="28" y2="10" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="10" x2="10" y2="28" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="330" x2="28" y2="330" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="330" x2="10" y2="312" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="10" x2="572" y2="10" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="10" x2="590" y2="28" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="330" x2="572" y2="330" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="330" x2="590" y2="312" stroke="var(--rule2)" stroke-width="1"/>
+<text x="36" y="62" font-size="30" font-weight="400" text-anchor="start" class="light f-ink">Jatzo</text>
+<text x="36" y="100" font-size="20" font-weight="300" text-anchor="start" class="light f-ink2">Is this email phishing or invoice fraud?</text>
+<text x="36" y="228" font-size="76" font-weight="200" text-anchor="start" class="light f-accent">172</text>
+<text x="178" y="196" font-size="19" font-weight="300" text-anchor="start" class="light f-ink2">detection rules for</text>
+<text x="178" y="222" font-size="19" font-weight="300" text-anchor="start" class="light f-ink2">phishing and fraud</text>
+<circle cx="40" cy="264" r="3" fill="var(--accent)"/>
+<text x="54" y="270" font-size="18" font-weight="400" text-anchor="start" class="sans f-ink2">5 free checks a month, results in plain English.</text>
+<text x="36" y="310" font-size="15" font-weight="400" text-anchor="start" class="sans f-muted">Phishing</text>
+<text x="126" y="310" font-size="15" font-weight="400" text-anchor="start" class="sans f-muted">Invoice fraud</text>
+<text x="256" y="310" font-size="15" font-weight="400" text-anchor="start" class="sans f-muted">SPF, DKIM, DMARC</text>
+</svg>

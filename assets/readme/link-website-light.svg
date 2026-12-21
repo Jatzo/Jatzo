@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120" width="600" height="120" role="img" aria-labelledby="t d">
+<title id="t">Website: jatzo.co.uk</title>
+<desc id="d">Website: jatzo.co.uk</desc>
+<style>svg{--paper:#04090c;--paper2:#091015;--ink:#ebeff2;--ink2:#bdc6ca;--muted:#89949a;--rule:#20282c;--rule2:#30393f;--accent:#bcf053;}.f-paper{fill:var(--paper);}.f-paper2{fill:var(--paper2);}.f-ink{fill:var(--ink);}.f-ink2{fill:var(--ink2);}.f-muted{fill:var(--muted);}.f-rule{fill:var(--rule);}.f-rule2{fill:var(--rule2);}.f-accent{fill:var(--accent);}.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;}.light{font-family:'Segoe UI Light', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;}.tech{font-family:Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;}.display{font-family:'Segoe UI Variable Display', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;}.mono{font-family:ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, Menlo, monospace;font-variant-numeric:tabular-nums;}.caps{text-transform:uppercase;letter-spacing:0.02em;}@media (prefers-reduced-motion: reduce){*{animation:none !important;}}</style>
+<rect x="0" y="0" width="600" height="120" rx="8" fill="var(--paper)" stroke="none" stroke-width="1"/>
+<line x1="10" y1="10" x2="26" y2="10" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="10" x2="10" y2="26" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="110" x2="26" y2="110" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="10" y1="110" x2="10" y2="94" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="10" x2="574" y2="10" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="10" x2="590" y2="26" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="110" x2="574" y2="110" stroke="var(--rule2)" stroke-width="1"/>
+<line x1="590" y1="110" x2="590" y2="94" stroke="var(--rule2)" stroke-width="1"/>
+<text x="36" y="50" font-size="17" font-weight="400" text-anchor="start" class="sans f-muted">Website</text>
+<text x="36" y="92" font-size="30" font-weight="300" text-anchor="start" class="light f-ink">jatzo.co.uk</text>
+</svg>
