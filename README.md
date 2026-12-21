@@ -48,10 +48,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/section-skills-dark.svg"><img src="assets/readme/section-skills-light.svg" width="100%" alt="Skills and tools"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cfastapi%2Creact%2Csqlite%2Cdocker%2Clinux%2Cgit%2Cgithubactions&theme=dark&perline=9">
-  <img alt="Python, TypeScript, FastAPI, React, SQLite, Docker, Linux, Git and GitHub Actions" src="https://skillicons.dev/icons?i=py,ts,fastapi,react,sqlite,docker,linux,git,githubactions&theme=light&perline=9">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cfastapi%2Creact%2Csqlite%2Cdocker%2Clinux%2Cgit%2Cgithubactions&theme=dark&perline=9">
+    <img alt="Python, TypeScript, FastAPI, React, SQLite, Docker, Linux, Git and GitHub Actions" src="https://skillicons.dev/icons?i=py,ts,fastapi,react,sqlite,docker,linux,git,githubactions&theme=light&perline=9">
+  </picture>
+</p>
 
 <details>
 <summary><b>What I work with, in detail</b></summary>

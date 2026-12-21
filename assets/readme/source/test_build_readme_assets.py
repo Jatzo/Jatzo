@@ -167,6 +167,9 @@ class ReadmeText(unittest.TestCase):
         self.assertEqual(self.readme.count("<details>"), 2)
         self.assertIn("skillicons.dev/icons?i=py%2Cts", self.readme)
 
+    def test_the_skill_icons_are_centred(self):
+        self.assertRegex(self.readme, r'<p align="center">\s*<picture>\s*<source[^>]*skillicons\.dev')
+
     def test_every_image_the_readme_points_at_exists(self):
         for path in re.findall(r'(?:src|srcset)="(assets/[^"]+)"', self.readme):
             with self.subTest(path):
